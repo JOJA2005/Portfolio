@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Amal Rahman — Graphic Designer crafting bold visual identities, layouts, and digital experiences that make brands unforgettable." />
+  <title>Amal Rahman — Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- PAGE LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo"><span class="logo-j">A</span>mal Rahman</div>
+      <div class="loader-bar">
+        <div class="loader-fill" id="loader-fill"></div>
+      </div>
+      <span class="loader-label">Loading</span>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-j">A</span>mal Rahman
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-left">
+      <div class="hero-content" id="hero-content">
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          <span>Portfolio 2026</span>
+        </div>
+        <h1 class="hero-headline">
+          <span class="line-1">Hello, I'm</span>
+          <span class="line-2">Amal<span class="accent">.</span></span>
+          <span class="line-3">Graphic Designer</span>
+          <span class="line-4">&amp; Visual Creator</span>
+        </h1>
+        <p class="hero-subtext">
+          I design identities, layouts &amp; digital visuals<br />
+          that give brands a voice people remember.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn-primary">
+            <span>Get In Touch</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#work" class="btn-secondary">View Work</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">120+</span>
+            <span class="stat-label">Projects Done</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">40+</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="portrait.jpg" alt="Amal Rahman — Graphic Designer" class="hero-portrait" id="hero-portrait"
+        onerror="this.style.display='none'; document.getElementById('portrait-fallback').style.display='flex';" />
+      <div class="portrait-fallback" id="portrait-fallback">
+        <div class="fallback-inner">
+          <div class="fallback-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z" />
+            </svg>
+          </div>
+          <p>Add portrait.jpg<br />to this folder</p>
+        </div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-noise"></div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section about-section">
+    <div class="section-inner about-inner">
+      <div class="about-left">
+        <div class="about-img-wrap">
+          <img src="about.jpg" alt="Amal Rahman" class="about-img"
+            onerror="this.parentElement.classList.add('no-img')" />
+          <div class="about-img-decor"></div>
+          <div class="about-img-tag">
+            <span class="dot"></span>
+            Available for Work
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="section-eyebrow">
+          <span class="dot"></span>
+          <span>About Me</span>
+        </div>
+        <h2 class="section-title"><span class="accent">About</span></h2>
+        <p class="about-text">
+          I'm <strong>Amal Rahman</strong>, a trusted creative designer helping brands build strong, clear, and
+          impactful visual identities.
+        </p>
+        <p class="about-text">
+          I specialize in branding, packaging, and digital design — delivering work that is not only visually refined
+          but strategically built to communicate, connect, and perform. Every project is approached with a deep focus on
+          clarity, consistency, and real business value.
+        </p>
+        <p class="about-text">
+          Clients work with me for a reliable and structured process — from understanding your vision to delivering
+          polished, production-ready results on time.
+        </p>
+        <p class="about-text">
+          If you're looking for a designer you can trust to handle your brand with precision and purpose, I'm here to
+          bring your ideas to life.
+        </p>
+        <div class="about-values">
+          <div class="about-value">
+            <div class="about-value-icon">✦</div>
+            <div>
+              <strong>Trusted &amp; Reliable</strong>
+              <span>Consistent quality and on-time delivery</span>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="about-value-icon">✦</div>
+            <div>
+              <strong>Client-Focused</strong>
+              <span>Clear communication, smooth collaboration</span>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="about-value-icon">✦</div>
+            <div>
+              <strong>Detail-Driven</strong>
+              <span>Professional, refined, and ready for real-world use</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-actions">
+          <a href="mailto:amalrahmanwdr@gmail.com" class="btn-primary">
+            <span>Get in Touch</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#work" class="btn-secondary" style="margin-left:24px">View My Work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK SECTION -->
+  <section id="work" class="section work-section">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <span class="dot"></span>
+          <span>Selected Work</span>
+        </div>
+        <h2 class="section-title"><span class="accent">Work</span></h2>
+      </div>
+      <p class="work-intro">A selection of my recent work — blending creativity, strategy, and design thinking to
+        deliver impactful results.</p>
+      <div class="work-grid">
+        <article class="work-card work-card--large">
+          <div class="work-card-img brand-slider-wrap">
+            <div class="brand-slider" id="brandSlider">
+              <div class="brand-slide active">
+                <img src="brand-ignite.jpg" alt="Ignite Energies Brand Identity" class="brand-slide-img"
+                  onclick="openLightbox('brand-ignite.jpg','Ignite Energies — Brand Identity')" />
+                <div class="brand-slide-label">Ignite Energies — Brand Identity</div>
+              </div>
+              <div class="brand-slide">
+                <img src="brand-bdaa.jpg" alt="BDAA Brand Identity" class="brand-slide-img"
+                  onclick="openLightbox('brand-bdaa.jpg','BDAA — Brand Identity System')" />
+                <div class="brand-slide-label">BDAA — Brand Identity System</div>
+              </div>
+            </div>
+            <div class="brand-slider-nav">
+              <button class="brand-dot active" onclick="goBrandSlide(0)" aria-label="Slide 1"></button>
+              <button class="brand-dot" onclick="goBrandSlide(1)" aria-label="Slide 2"></button>
+            </div>
+            <button class="brand-arrow brand-arrow--prev" onclick="prevBrandSlide()" aria-label="Previous">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <button class="brand-arrow brand-arrow--next" onclick="nextBrandSlide()" aria-label="Next">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+          <div class="work-card-info">
+            <span class="work-card-tag">Branding Design</span>
+            <h3 class="work-card-title">Brand Identity System</h3>
+            <p class="work-card-desc">A complete visual identity built from the ground up — custom logo suite, curated
+              color palette, type hierarchy, brand voice guidelines, and a full brand bible. Designed to communicate
+              authenticity and build lasting recognition across every touchpoint.</p>
+            <a href="#contact" class="work-card-link">
+              Inquire About This <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-img work-card-img--photo" style="cursor:pointer;"
+            onclick="openLightbox('social-media-kit.jpg','Teat Treats — Social Media Kit')">
+            <img src="social-media-kit.jpg" alt="Teat Treats Social Media Kit" class="work-card-photo" />
+            <div class="work-card-overlay work-card-overlay--photo"></div>
+            <div class="work-card-zoom-hint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
+              </svg>
+              Click to view
+            </div>
+          </div>
+          <div class="work-card-info">
+            <span class="work-card-tag">Social Media Design</span>
+            <h3 class="work-card-title">Social Media Kit</h3>
+            <p class="work-card-desc">Scroll-stopping social content — post templates, story frames, highlight covers,
+              and reel thumbnails crafted with consistent aesthetics that build brand presence across Instagram,
+              LinkedIn, and beyond.</p>
+            <a href="#contact" class="work-card-link">
+              Inquire About This <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-img work-card-img--photo" style="cursor:pointer;"
+            onclick="openLightbox('uiux-design.png','Teat Treats — UI/UX App Design')">
+            <img src="uiux-design.png" alt="Teat Treats UI/UX App Design" class="work-card-photo" />
+            <div class="work-card-overlay work-card-overlay--photo"></div>
+            <div class="work-card-zoom-hint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
+              </svg>
+              Click to view
+            </div>
+          </div>
+          <div class="work-card-info">
+            <span class="work-card-tag">UI/UX Design</span>
+            <h3 class="work-card-title">UI/UX Design</h3>
+            <p class="work-card-desc">User-centered interface design focused on clarity, flow, and usability — from
+              wireframes and user flows to polished high-fidelity screens that feel intuitive and look exceptional.</p>
+            <a href="#contact" class="work-card-link">
+              Inquire About This <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work-card work-card--large">
+          <div class="work-card-img brand-slider-wrap">
+            <div class="brand-slider" id="packagingSlider">
+              <div class="brand-slide active">
+                <img src="packaging-ignite.png" alt="Ignite Energies NS60 Packaging" class="brand-slide-img"
+                  onclick="openLightbox('packaging-ignite.png','Ignite Energies — NS60 Packaging Design')" />
+                <div class="brand-slide-label">Ignite Energies — NS60 Packaging</div>
+              </div>
+              <div class="brand-slide">
+                <img src="packaging-zingberree.png" alt="Zingberree Amla Juice Packaging" class="brand-slide-img"
+                  onclick="openLightbox('packaging-zingberree.png','Zingberree — Amla Juice Packaging Design')" />
+                <div class="brand-slide-label">Zingberree — Amla Juice Packaging</div>
+              </div>
+            </div>
+            <div class="brand-slider-nav">
+              <button class="brand-dot active" onclick="goPackagingSlide(0)" aria-label="Slide 1"></button>
+              <button class="brand-dot" onclick="goPackagingSlide(1)" aria-label="Slide 2"></button>
+            </div>
+            <button class="brand-arrow brand-arrow--prev" onclick="prevPackagingSlide()" aria-label="Previous">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <button class="brand-arrow brand-arrow--next" onclick="nextPackagingSlide()" aria-label="Next">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+          <div class="work-card-info">
+            <span class="work-card-tag">Packaging Design</span>
+            <h3 class="work-card-title">Packaging Design</h3>
+            <p class="work-card-desc">Premium product packaging designed for shelf impact and brand consistency — from
+              concept and structural layout to surface artwork, dielines, and print-ready production files delivered
+              with full accuracy.</p>
+            <a href="#contact" class="work-card-link">
+              Inquire About This <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-img work-card-img--photo" style="cursor:pointer;"
+            onclick="openLightbox('print-editorial.jpg','Annual Magazine 2024–25 — Print &amp; Editorial Design')">
+            <img src="print-editorial.jpg" alt="Annual Magazine 2024-25 Print Design" class="work-card-photo" />
+            <div class="work-card-overlay work-card-overlay--photo"></div>
+            <div class="work-card-zoom-hint">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35M11 8v6M8 11h6" />
+              </svg>
+              Click to view
+            </div>
+          </div>
+          <div class="work-card-info">
+            <span class="work-card-tag">Print &amp; Editorial</span>
+            <h3 class="work-card-title">Print &amp; Editorial Design</h3>
+            <p class="work-card-desc">Brochures, flyers, menus, magazines, and print collateral designed with precision
+              typography and layout — production-ready files that look as sharp in print as they do on screen.</p>
+            <a href="#contact" class="work-card-link">
+              Inquire About This <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="work-cta">
+        <a href="#contact" class="btn-primary">
+          <span>Start a Project</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section skills-section">
+    <div class="section-inner">
+      <div class="section-header">
+        <div class="section-eyebrow">
+          <span class="dot"></span>
+          <span>Expertise</span>
+        </div>
+        <h2 class="section-title"><span class="accent">Skills</span></h2>
+        <p class="section-sub">Proficient in industry-standard design tools, enabling the creation of high-quality
+          visuals, branding, and layout designs with precision and creativity.</p>
+      </div>
+      <div class="tool-cards-grid">
+        <div class="tool-card">
+          <div class="tool-card-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" fill="#7D2AE8" opacity="0.1" />
+              <path
+                d="M30 10C19 10 10 19 10 30C10 41 19 50 30 50C41 50 50 41 50 30C50 19 41 10 30 10ZM38.5 36.5C36.8 39.6 33.6 41.5 30 41.5C24.2 41.5 19.5 36.8 19.5 31C19.5 25.2 24.2 20.5 30 20.5C33.6 20.5 36.8 22.4 38.5 25.5L34.3 28C33.4 26.5 31.8 25.5 30 25.5C26.7 25.5 24 28.2 24 31.5C24 34.8 26.7 37.5 30 37.5C31.8 37.5 33.4 36.5 34.3 35L38.5 36.5Z"
+                fill="#7D2AE8" />
+            </svg>
+          </div>
+          <span class="tool-card-name">Canva</span>
+          <span class="tool-card-desc">Social &amp; Brand Visuals</span>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" rx="12" fill="#31A8FF" opacity="0.1" />
+              <text x="30" y="39" text-anchor="middle" font-size="24" font-weight="900" font-family="sans-serif"
+                fill="#31A8FF">Ps</text>
+            </svg>
+          </div>
+          <span class="tool-card-name">Adobe Photoshop</span>
+          <span class="tool-card-desc">Photo Editing &amp; Compositing</span>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" rx="12" fill="#FF9A00" opacity="0.1" />
+              <text x="30" y="39" text-anchor="middle" font-size="24" font-weight="900" font-family="sans-serif"
+                fill="#FF9A00">Ai</text>
+            </svg>
+          </div>
+          <span class="tool-card-name">Adobe Illustrator</span>
+          <span class="tool-card-desc">Vector &amp; Logo Design</span>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" rx="12" fill="#FF3366" opacity="0.1" />
+              <text x="30" y="39" text-anchor="middle" font-size="24" font-weight="900" font-family="sans-serif"
+                fill="#FF3366">Id</text>
+            </svg>
+          </div>
+          <span class="tool-card-name">Adobe InDesign</span>
+          <span class="tool-card-desc">Layouts &amp; Print Publishing</span>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" rx="12" fill="#1A73E8" opacity="0.1" />
+              <path d="M30 12L14 48H22L30 30L38 48H46L30 12Z" fill="#1A73E8" opacity="0.45" />
+              <path d="M24.5 40L30 27L35.5 40H24.5Z" fill="#1A73E8" />
+            </svg>
+          </div>
+          <span class="tool-card-name">Affinity Designer</span>
+          <span class="tool-card-desc">Precision Vector Illustration</span>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card-icon">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="60" height="60" rx="12" fill="#1E1E1E" opacity="0.3" />
+              <!-- Figma logo: authentic shape -->
+              <!-- Bottom-left: green circle -->
+              <circle cx="30" cy="38" r="7" fill="#1ABCFE" />
+              <!-- Top-left: red -->
+              <path d="M23 16h7a7 7 0 0 1 0 14h-7V16z" fill="#FF7262" />
+              <!-- Top-right: purple -->
+              <path d="M30 16h7a7 7 0 0 1 0 14h-7V16z" fill="#A259FF" />
+              <!-- Middle-left: orange -->
+              <path d="M23 30h7v14a7 7 0 0 1-7-7v-7z" fill="#0ACF83" />
+              <!-- Middle-right: blue center -->
+              <path d="M30 30h7a7 7 0 0 1 0 14h-7V30z" fill="#F24E1E" />
+            </svg>
+          </div>
+          <span class="tool-card-name">Figma</span>
+          <span class="tool-card-desc">UI Design &amp; Prototyping</span>
+        </div>
+      </div>
+      <p class="skills-tagline">Tools I use to bring ideas to life with clarity and creativity.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section contact-section">
+    <div class="section-inner contact-inner">
+      <div class="contact-left">
+        <div class="section-eyebrow">
+          <span class="dot"></span>
+          <span>Let's Talk</span>
+        </div>
+        <h2 class="section-title"><span class="accent">Contact</span></h2>
+        <p class="contact-intro">
+          Have a project in mind? Looking for a designer who brings ideas to life with clarity and creativity? I'd love
+          to hear from you. Let's work together to build something exceptional.
+        </p>
+        <p class="contact-intro" style="margin-top:-16px; margin-bottom:32px;">
+          Whether it's a full brand identity, packaging design, social media kit, or a UI/UX project — I'm available for
+          freelance collaborations and long-term partnerships.
+        </p>
+        <div class="contact-details">
+          <a href="mailto:amalrahmanwdr@gmail.com" class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-detail-label">Email — drop me a message</span>
+              <span class="contact-detail-val">amalrahmanwdr@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/j_o_j_a__/" target="_blank" rel="noopener noreferrer"
+            class="contact-detail-item">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-detail-label">Instagram — drop me a message</span>
+              <span class="contact-detail-val">@j_o_j_a__</span>
+            </div>
+          </a>
+        </div>
+        <div class="contact-cta-wrap">
+          <a href="mailto:amalrahmanwdr@gmail.com" class="btn-primary">
+            <span>Get in Touch</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <p class="contact-freelance-tag">✦ Open to freelance projects &amp; creative collaborations worldwide.</p>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="form-name">Full Name</label>
+            <input type="text" id="form-name" name="name" placeholder="Your name" autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Email Address</label>
+            <input type="email" id="form-email" name="email" placeholder="you@example.com" autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" name="subject" placeholder="Project brief, collab, etc." />
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">
+            <span>Send Message</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 19-7z" />
+            </svg>
+          </button>
+          <div class="form-success" id="form-success">
+            <span>✦</span> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#home" class="nav-logo footer-logo">
+          <span class="logo-j">A</span>mal
+        </a>
+        <p class="footer-tagline">Designing visuals that leave a mark.</p>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Amal Rahman. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#work" class="footer-link">Work</a>
+          <a href="#skills" class="footer-link">Skills</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <script src="script.js"></script>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div class="lightbox-backdrop" onclick="closeLightbox()"></div>
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </svg>
+    </button>
+    <div class="lightbox-inner">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+</body>
+
+</html>
